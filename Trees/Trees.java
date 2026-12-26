@@ -1,5 +1,4 @@
 public class Trees {
-
     int data;
     Trees left;
     Trees right;
@@ -9,7 +8,6 @@ public class Trees {
         left = null;
         right = null;
     }
-
     public static void main(String[] args) {
 
         Trees t = new Trees(10);
