@@ -1,5 +1,4 @@
 public class MultipleNodes {
-    
     int data;
     MultipleNodes left;
     MultipleNodes right;
@@ -10,10 +9,8 @@ public class MultipleNodes {
         left=null;
         right=null;
     }
-
 public static void main(String args[])
 {
-
     MultipleNodes m=new MultipleNodes(10);
 
     m.left=new MultipleNodes(20);
