@@ -8,9 +8,8 @@ class Problem5 {
         String s;
         int n;
         float f;
-        int ff; // To Store floor of float variable f
-
-       
+        int ff; 
+        
         s=sc.nextLine();
         n=sc.nextInt();
         f=sc.nextFloat();
