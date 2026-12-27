@@ -63,8 +63,7 @@ class BinarySearchTree
             {
                 System.out.println("Right: "+root.right.data);
             }
-        }
-    
+        }  
 }
 public class InsertionComparison {
 
@@ -77,6 +76,5 @@ public class InsertionComparison {
         b.insert(3);
         b.insert(6);
         b.display();
-    }
-    
+    }   
 }
