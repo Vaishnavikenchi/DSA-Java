@@ -16,6 +16,5 @@ class Comparetwonumbers
         {
             System.out.print("0");
         }
-    }
-  
+    }  
 }
