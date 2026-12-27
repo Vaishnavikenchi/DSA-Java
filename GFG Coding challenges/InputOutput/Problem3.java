@@ -11,7 +11,6 @@ class Problem3
         String b = sc.next();
         System.out.print(a);
         System.out.print(b);
-        sc.close();
-        
+        sc.close();        
     }
 }
