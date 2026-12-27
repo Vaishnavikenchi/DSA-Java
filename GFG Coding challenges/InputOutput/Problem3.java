@@ -9,6 +9,9 @@ class Problem3
 
         String a = sc.next();
         String b = sc.next();
+        System.out.print(a);
+        System.out.print(b);
+        sc.close();
         
     }
 }

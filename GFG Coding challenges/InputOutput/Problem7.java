@@ -10,5 +10,6 @@ class Problem7
         a=sc.nextBoolean();
 
         System.out.print(a ? 1 : 0);
+        sc.close();
     }
 }

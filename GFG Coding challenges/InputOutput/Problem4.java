@@ -11,5 +11,6 @@ class Problem4
         String separator = sc.nextLine();
         
         System.out.print(s1+separator+s2);
+        sc.close();
     }
 }

@@ -19,5 +19,6 @@ class Problem5 {
         System.out.println(s);
         System.out.println(n);
         System.out.println(ff);
+        sc.close();
     }
 }
