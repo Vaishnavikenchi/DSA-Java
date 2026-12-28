@@ -15,5 +15,4 @@ public class IfStatement
         System.out.print("Number");
           sc.close();
     }
-  
 }
