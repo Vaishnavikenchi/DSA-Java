@@ -10,7 +10,6 @@ class Decision {
 
        System.out.println(n);
        System.out.println(m);
-       sc.close();
-        
+       sc.close();        
     }
 }
