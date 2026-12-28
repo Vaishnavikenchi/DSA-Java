@@ -8,7 +8,6 @@ class GFG {
         int n = sc.nextInt();
 
         System.out.println(n);
-        sc.close();
-        
+        sc.close();       
     }
 }
