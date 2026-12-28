@@ -24,6 +24,5 @@ class FizzBuzz {
            System.out.print(n);
         }
         sc.close();
-    }
-    
+    }   
 }
