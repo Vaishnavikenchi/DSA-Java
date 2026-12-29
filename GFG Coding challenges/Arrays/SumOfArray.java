@@ -9,6 +9,6 @@ class SumOfArray
         {
             sum=sum+arr[i];
         }
-        return sum;
+       return sum;
     }
 }
