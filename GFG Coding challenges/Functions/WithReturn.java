@@ -1,8 +1,9 @@
 package Functions;
 
-class Solution {
-    int returnValueFunction(int n) {
-        
+class Solution
+{
+    int returnValueFunction(int n) 
+    {    
         return n*2;
     }
 }
