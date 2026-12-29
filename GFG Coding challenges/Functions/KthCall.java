@@ -1,13 +1,11 @@
 package Functions;
 
-class Solution {
-    
+class Solution 
+{    
     int count;
-    void utility() {
-
+    void utility() 
+    {
         count++;
-
         System.out.print(count);
     }
 }
-
