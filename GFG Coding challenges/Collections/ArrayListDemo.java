@@ -29,14 +29,12 @@ class ArrayListDemo
         {
         Collections.reverse(a);
     }
-    public void sort(ArrayList<Integer> a) {
-        
-       
+    public void sort(ArrayList<Integer> a) 
+        {
         Collections.sort(a);
     }
-
-    public int size(ArrayList<Integer> a) {
-       
+    public int size(ArrayList<Integer> a)
+        {
         return a.size();
     }
 }
