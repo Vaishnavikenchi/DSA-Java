@@ -1,6 +1,6 @@
 package Functions;
 
-class Solution
+class WithArguments
  {
     public static int argumentFunction(int a, int b) 
     {

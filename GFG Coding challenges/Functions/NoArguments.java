@@ -1,6 +1,6 @@
 package Functions;
 
-class Solution
+class NoArguments
 {    
     public static void helloFunction()
     {

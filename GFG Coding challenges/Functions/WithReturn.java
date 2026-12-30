@@ -1,6 +1,6 @@
 package Functions;
 
-class Solution
+class WithReturn
 {
     int returnValueFunction(int n) 
     {    
