@@ -1,7 +1,7 @@
 package OOP;
 
-class SalesEmployee {
-   
+class SalesEmployee 
+{   
     int id;
     int salary;
     
@@ -11,16 +11,13 @@ class SalesEmployee {
         salary=s;
     }
 }
-
-class Employee extends SalesEmployee {
-   
+class Employee extends SalesEmployee 
+{   
     int sales;
     
     Employee(int i,int sa,int S)
     {
        super(i,sa);
-       sales=S;
-       
+       sales=S;      
     }
-    
 }
