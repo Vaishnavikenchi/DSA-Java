@@ -1,15 +1,13 @@
 package OOP;
 
 class Demo {
-    // Define the properties brand, model and year
+   
     String brand;
     String model;
     int year;
-     
-
-    // Constructor
+    
     public Demo(String b, String m, int y) {
-        // Initialize brand, model, and year
+    
         brand=b;
         model=m;
         year=y;
