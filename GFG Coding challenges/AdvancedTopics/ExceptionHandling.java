@@ -5,8 +5,7 @@ class ExceptionHandling
     public int findMin(int a, int b) {
 
         int add, sub, mul, div;
-
-        
+     
         add = a + b;
         int min = add;
 
