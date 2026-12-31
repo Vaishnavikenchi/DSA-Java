@@ -47,8 +47,5 @@ public class InsertionBinaryTree
        System.out.println(b.root.left.right.data);
        System.out.println(b.root.right.left.data);
        System.out.println(b.root.right.right.data);
-    
-
-
     }
 }
