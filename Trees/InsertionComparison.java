@@ -9,7 +9,6 @@ class Node
         this.data = data;
     }
 }
-
 class BinarySearchTree
 {
     Node root = null;
@@ -26,7 +25,6 @@ class BinarySearchTree
             root = new Node(data);
             return;
         }
-
         Node current = root;
 
         while(true)
@@ -53,7 +51,6 @@ class BinarySearchTree
             }
         }
     }
-
     void display()
     {
         System.out.println("Root: " + root.data);
@@ -65,7 +62,6 @@ class BinarySearchTree
             System.out.println("Right: " + root.right.data);
     }
 }
-
 public class InsertionComparison
 {
     public static void main(String args[])
@@ -77,7 +73,6 @@ public class InsertionComparison
         b.insert(12);
         b.insert(3);
         b.insert(6);
-
         b.display();
     }
 }
